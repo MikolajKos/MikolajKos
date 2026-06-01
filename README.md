@@ -9,11 +9,11 @@
 🏗 Current C Project:\
 [Warehouse Simulator](https://github.com/MikolajKos/shipping-warehouse-simulator.git)
 
-🎯 My Goal: AI Debugging Assistant with Libclang:\
-[Treevial](https://github.com/MikolajKos/treevial.git)
+🎯 My Goal: Distributed Log Analysis System (C++, Asio, Docker, AWS):\
+[LogGrid](https://github.com/MikolajKos/LogGrid)
 
-if ( You_want_to_reach_me )<br>
-    📫 myPrivateEmail = "<b>niko.kosiorek@gmail.com</b>";
+if ( 📫 contact )<br>
+&nbsp;&nbsp;&nbsp;m_myPrivateEmail = "<b>niko.kosiorek@gmail.com</b>";
 
 <img src="https://media3.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" style="height:240px;"/>
 
