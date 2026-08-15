@@ -1,16 +1,23 @@
 # Mikołaj Kosiorek
-**C/C++ Enthusiast**
+
+[LinkedIn](www.linkedin.com/in/mikołaj-kosiorek-b09021243) | [Freelance](https://webdev.mkosiorek.pl/)
+
+### C/C++ Enthusiast
 - 👋 Hi, I’m Mikołaj from Poland ⬜🟥  
 - 👀 I’m interested in programming, technology, AI, space exploration, the laws of the universe, and history in general  
 - 🌱 I’m currently focusing on learning C++ and deepening my knowledge in software development  
-- 🎓 I am a second-year student at Cracow University of Technology (Politechnika Krakowska)  
+- 🎓 I am a third-year student at Cracow University of Technology (Politechnika Krakowska)  
 - 💻 I run a small business doing freelance work building websites and WooCommerce shops (WordPress CMS) as a side job 
 
-🏗 Current C Project:\
+
+
+### 🎯 Distributed Log Analysis System (C++, Asio, Docker, AWS):
+[LogGrid](https://github.com/MikolajKos/LogGrid)
+
+### 🏗 Warehouse C Project:
 [Warehouse Simulator](https://github.com/MikolajKos/shipping-warehouse-simulator.git)
 
-🎯 My Goal: Distributed Log Analysis System (C++, Asio, Docker, AWS):\
-[LogGrid](https://github.com/MikolajKos/LogGrid)
+---
 
 if ( 📫 contact )<br>
 &nbsp;&nbsp;&nbsp;m_myPrivateEmail = "<b>niko.kosiorek@gmail.com</b>";
