@@ -1,6 +1,6 @@
 # Mikołaj Kosiorek
 
-[LinkedIn](www.linkedin.com/in/mikołaj-kosiorek-b09021243) | [Freelance](https://webdev.mkosiorek.pl/)
+[LinkedIn](https://www.linkedin.com/in/miko%C5%82aj-kosiorek-b09021243/) | [Freelance](https://webdev.mkosiorek.pl/)
 
 ### C/C++ Enthusiast
 - 👋 Hi, I’m Mikołaj from Poland ⬜🟥  
