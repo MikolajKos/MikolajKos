@@ -6,7 +6,7 @@
 </style>
 <defs><clipPath id="c"><rect width="580" height="250" rx="16"/></clipPath></defs>
 <g clip-path="url(#c)">
-<rect width="580" height="250" fill="#04060b"/>
+<rect width="580" height="250" fill="#000000"/>
 <g transform="translate(330 0)"><circle cx="66.7" cy="60.3" r="1.0" fill="#fff" opacity="0.43" class="tw tw0"/>
 <circle cx="246.4" cy="229.6" r="1.0" fill="#fff" opacity="0.36"/>
 <circle cx="203.5" cy="104.8" r="0.8" fill="#fff" opacity="0.50"/>
