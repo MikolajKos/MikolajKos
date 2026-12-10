@@ -1,30 +1,23 @@
-# Mikołaj Kosiorek
+<a href="https://mickeywalker.me"><img src="assets/banner-2.svg" alt="Mickey Walker: To Experience. To Expand. To Express." width="100%"></a>
 
-[LinkedIn](https://www.linkedin.com/in/miko%C5%82aj-kosiorek-b09021243/) | [Freelance](https://webdev.mkosiorek.pl/)
+<br>
 
-### C/C++ Enthusiast
-- 👋 Hi, I’m Mikołaj from Poland ⬜🟥  
-- 👀 I’m interested in programming, technology, AI, space exploration, the laws of the universe, and history in general  
-- 🌱 I’m currently focusing on learning C++ and deepening my knowledge in software development  
-- 🎓 I am a third-year student at Cracow University of Technology (Politechnika Krakowska)  
-- 💻 I run a small business doing freelance work building websites and WooCommerce shops (WordPress CMS) as a side job 
+Hi, I'm **Mikołaj**, writing as **Mickey Walker**. I study computer science at Cracow University of Technology, write modern C++, and spend too much time looking at the sky. To reach the stars, for a while I keep my feet on the Earth: building distributed systems, competing for satellite grants, and writing about all of it on my blog.
 
+<br>
 
+<p>
+  <a href="https://github.com/MikolajKos/LogGrid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/loggrid-dark-3.svg"><img src="assets/loggrid-light-3.svg" alt="LogGrid: distributed log analysis system in C++, Asio, Docker, AWS" width="49%"></picture></a>
+  <a href="https://github.com/MikolajKos/crazy-printer-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crazy-printer-dark-3.svg"><img src="assets/crazy-printer-light-3.svg" alt="Crazy Printer API: C++20 multithreaded fake log generator" width="49%"></picture></a>
+</p>
+<p>
+  <a href="https://mickeywalker.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mickeywalker-dark-3.svg"><img src="assets/mickeywalker-light-3.svg" alt="mickeywalker.me: bilingual blog built with Next.js" width="49%"></picture></a>
+</p>
 
-### 🎯 Distributed Log Analysis System (C++, Asio, Docker, AWS):
-[LogGrid](https://github.com/MikolajKos/LogGrid)
+<br>
 
-### 🏗 Warehouse C Project:
-[Warehouse Simulator](https://github.com/MikolajKos/shipping-warehouse-simulator.git)
-
----
-
-if ( 📫 contact )<br>
-&nbsp;&nbsp;&nbsp;m_myPrivateEmail = "<b>niko.kosiorek@gmail.com</b>";
-
-<img src="https://media3.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" style="height:240px;"/>
-
-<!---
-MikolajKos/MikolajKos is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">
+  <a href="https://mickeywalker.me"><b>mickeywalker.me</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/miko%C5%82aj-kosiorek-b09021243/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:hello@mickeywalker.me"><b>hello@mickeywalker.me</b></a>
+</p>
