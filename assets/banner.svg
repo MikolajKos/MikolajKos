@@ -5,8 +5,8 @@
 @media (prefers-reduced-motion: reduce){.tw{animation:none}}
 </style>
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#151c2a"/></linearGradient>
-<radialGradient id="planet" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#3b6fb6"/><stop offset="0.6" stop-color="#1b3354"/><stop offset="1" stop-color="#0b1020"/></radialGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000000"/><stop offset="1" stop-color="#04060b"/></linearGradient>
+<radialGradient id="planet" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#2d5a99"/><stop offset="0.6" stop-color="#0e1d33"/><stop offset="1" stop-color="#000000"/></radialGradient>
 <clipPath id="r"><rect width="1200" height="400" rx="18"/></clipPath>
 </defs>
 <g clip-path="url(#r)">
