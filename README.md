@@ -6,30 +6,13 @@ Hi, I'm **Mikołaj**, writing as **Mickey Walker**. I study computer science at 
 
 <br>
 
-<h3 align="center">Projects</h3>
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <sub><b>DISTRIBUTED SYSTEMS</b></sub>
-      <h3><a href="https://github.com/MikolajKos/LogGrid">LogGrid</a></h3>
-      <p>A distributed log analysis system.</p>
-      <p><code>C++</code> <code>Asio</code> <code>Docker</code> <code>AWS</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <sub><b>C++20 · MULTITHREADING</b></sub>
-      <h3><a href="LINK">Crazy Printer API</a></h3>
-      <p>Because generating 2 terabytes of fake logs shouldn't be boring.</p>
-      <p><code>C++20</code> <code>async</code> <code>I/O</code></p>
-    </td>
-    <td width="33%" valign="top">
-      <sub><b>BILINGUAL BLOG</b></sub>
-      <h3><a href="https://mickeywalker.me">mickeywalker.me</a></h3>
-      <p>Travel and the self, technology, music and words.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>MDX</code></p>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/MikolajKos/LogGrid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/loggrid-dark.svg"><img src="assets/loggrid-light.svg" alt="LogGrid: distributed log analysis system in C++, Asio, Docker, AWS" width="49%"></picture></a>
+  <a href="LINK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crazy-printer-dark.svg"><img src="assets/crazy-printer-light.svg" alt="Crazy Printer API: C++20 multithreaded fake log generator" width="49%"></picture></a>
+</p>
+<p>
+  <a href="https://mickeywalker.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mickeywalker-dark.svg"><img src="assets/mickeywalker-light.svg" alt="mickeywalker.me: bilingual blog built with Next.js" width="49%"></picture></a>
+</p>
 
 <br>
 
