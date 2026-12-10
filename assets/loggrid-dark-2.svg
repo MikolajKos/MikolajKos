@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="580" height="250" role="img" aria-label="LogGrid">
 <rect x="1" y="1" width="578" height="248" rx="16" fill="none" stroke="#3d444d" stroke-width="1.5"/>
-<path d="M17 1.5 H563" stroke="#5ec4b4" stroke-width="3" stroke-linecap="round"/>
 <g transform="translate(470 34)" fill="none" stroke="#5ec4b4" stroke-opacity="0.8" stroke-width="2"><circle cx="36" cy="36" r="34"/><circle cx="36" cy="36" r="18"/><path d="M2 36h68M36 2v68"/></g>
 <text x="36" y="58" fill="#5ec4b4" font-family="ui-monospace, 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="14" letter-spacing="2">DISTRIBUTED SYSTEMS</text>
 <text x="36" y="100" fill="#f0f6fc" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800">LogGrid</text>

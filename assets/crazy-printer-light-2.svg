@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="580" height="250" role="img" aria-label="Crazy Printer API">
 <rect x="1" y="1" width="578" height="248" rx="16" fill="none" stroke="#d1d9e0" stroke-width="1.5"/>
-<path d="M17 1.5 H563" stroke="#9a5418" stroke-width="3" stroke-linecap="round"/>
 <g transform="translate(470 34)" fill="none" stroke="#9a5418" stroke-opacity="0.8" stroke-width="2"><rect x="6" y="24" width="60" height="30" rx="4"/><path d="M18 24V6h36v18M18 46v20h36V46"/><path d="M24 54h24M24 60h18"/></g>
 <text x="36" y="58" fill="#9a5418" font-family="ui-monospace, 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="14" letter-spacing="2">C++20 · MULTITHREADING</text>
 <text x="36" y="100" fill="#1f2328" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800">Crazy Printer API</text>

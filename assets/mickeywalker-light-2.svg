@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="580" height="250" role="img" aria-label="mickeywalker.me">
 <rect x="1" y="1" width="578" height="248" rx="16" fill="none" stroke="#d1d9e0" stroke-width="1.5"/>
-<path d="M17 1.5 H563" stroke="#7b1e2e" stroke-width="3" stroke-linecap="round"/>
 <g transform="translate(470 34)" fill="none" stroke="#7b1e2e" stroke-opacity="0.8" stroke-width="2"><circle cx="36" cy="36" r="10"/><ellipse cx="36" cy="36" rx="34" ry="12" transform="rotate(-20 36 36)"/><circle cx="66" cy="26" r="3" fill="currentColor"/></g>
 <text x="36" y="58" fill="#7b1e2e" font-family="ui-monospace, 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="14" letter-spacing="2">BILINGUAL BLOG</text>
 <text x="36" y="100" fill="#1f2328" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800">mickeywalker.me</text>
