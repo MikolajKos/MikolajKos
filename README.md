@@ -6,13 +6,16 @@ Hi, I'm **Mikołaj**, writing as **Mickey Walker**. I study computer science at 
 
 <br>
 
-<p>
-  <a href="https://github.com/MikolajKos/LogGrid"><img src="assets/loggrid.svg" alt="LogGrid: distributed log analysis system in C++, Asio, Docker, AWS" width="49%"></a>
-  <a href="LINK"><img src="assets/crazy-printer.svg" alt="Crazy Printer API: C++20 multithreaded fake log generator" width="49%"></a>
-</p>
-<p>
-  <a href="https://mickeywalker.me"><img src="assets/mickeywalker.svg" alt="mickeywalker.me: bilingual blog built with Next.js" width="49%"></a>
-</p>
+### Projects
+
+**[LogGrid](https://github.com/MikolajKos/LogGrid)** – a distributed log analysis system.
+<sub>C++ · Asio · Docker · AWS</sub>
+
+**[Crazy Printer API](LINK)** – because generating 2 terabytes of fake logs shouldn't be boring.
+<sub>C++20 · asynchronous multithreading</sub>
+
+**[mickeywalker.me](https://mickeywalker.me)** – my bilingual blog: travel and the self, technology, music and words.
+<sub>Next.js · TypeScript · MDX</sub>
 
 <br>
 
