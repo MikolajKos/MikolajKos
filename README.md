@@ -6,16 +6,30 @@ Hi, I'm **Mikołaj**, writing as **Mickey Walker**. I study computer science at 
 
 <br>
 
-### Projects
+<h3 align="center">Projects</h3>
 
-**[LogGrid](https://github.com/MikolajKos/LogGrid)** – a distributed log analysis system.
-<sub>C++ · Asio · Docker · AWS</sub>
-
-**[Crazy Printer API](LINK)** – because generating 2 terabytes of fake logs shouldn't be boring.
-<sub>C++20 · asynchronous multithreading</sub>
-
-**[mickeywalker.me](https://mickeywalker.me)** – my bilingual blog: travel and the self, technology, music and words.
-<sub>Next.js · TypeScript · MDX</sub>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <sub><b>DISTRIBUTED SYSTEMS</b></sub>
+      <h3><a href="https://github.com/MikolajKos/LogGrid">LogGrid</a></h3>
+      <p>A distributed log analysis system.</p>
+      <p><code>C++</code> <code>Asio</code> <code>Docker</code> <code>AWS</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <sub><b>C++20 · MULTITHREADING</b></sub>
+      <h3><a href="LINK">Crazy Printer API</a></h3>
+      <p>Because generating 2 terabytes of fake logs shouldn't be boring.</p>
+      <p><code>C++20</code> <code>async</code> <code>I/O</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <sub><b>BILINGUAL BLOG</b></sub>
+      <h3><a href="https://mickeywalker.me">mickeywalker.me</a></h3>
+      <p>Travel and the self, technology, music and words.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>MDX</code></p>
+    </td>
+  </tr>
+</table>
 
 <br>
 
