@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="580" height="250" role="img" aria-label="Crazy Printer API">
-<rect x="1" y="1" width="578" height="248" rx="16" fill="none" stroke="#3d444d" stroke-width="1.5"/>
-<text x="36" y="58" fill="#e9a05c" font-family="ui-monospace, 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="14" letter-spacing="2">C++20 · MULTITHREADING</text>
-<text x="36" y="100" fill="#f0f6fc" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800">Crazy Printer API</text>
-<text y="138" fill="#9198a1" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18"><tspan x="36" dy="0">Because generating 2 Terabytes of fake</tspan><tspan x="36" dy="26">logs shouldn't be boring.</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 604 274" width="604" height="274" role="img" aria-label="Crazy Printer API">
+<rect x="1" y="1" width="578" height="248" rx="6" fill="none" stroke="#3d444d" stroke-width="1.5"/>
+<text x="36" y="86" fill="#f0f6fc" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800">Crazy Printer API</text>
+<text y="130" fill="#9198a1" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18"><tspan x="36" dy="0">Because generating 2 Terabytes of fake</tspan><tspan x="36" dy="26">logs shouldn't be boring.</tspan></text>
 <rect x="36" y="190" width="61" height="30" rx="15" fill="#e9a05c" fill-opacity="0.12" stroke="#e9a05c" stroke-opacity="0.5"/><text x="66.5" y="210" text-anchor="middle" fill="#e9a05c" font-family="ui-monospace, 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="14">C++20</text><rect x="107" y="190" width="61" height="30" rx="15" fill="#e9a05c" fill-opacity="0.12" stroke="#e9a05c" stroke-opacity="0.5"/><text x="137.5" y="210" text-anchor="middle" fill="#e9a05c" font-family="ui-monospace, 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="14">async</text><rect x="178" y="190" width="43" height="30" rx="15" fill="#e9a05c" fill-opacity="0.12" stroke="#e9a05c" stroke-opacity="0.5"/><text x="199.5" y="210" text-anchor="middle" fill="#e9a05c" font-family="ui-monospace, 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="14">I/O</text>
 </svg>

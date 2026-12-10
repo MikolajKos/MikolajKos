@@ -1,4 +1,4 @@
-<a href="https://mickeywalker.me"><img src="assets/banner-2.svg" alt="Mickey Walker: To Experience. To Expand. To Express." width="100%"></a>
+<a href="https://mickeywalker.me"><img src="assets/banner-3.svg" alt="Mickey Walker: To Experience. To Expand. To Express." width="100%"></a>
 
 <br>
 
@@ -6,13 +6,7 @@ Hi, I'm **Mikołaj**, writing as **Mickey Walker**. I study computer science at 
 
 <br>
 
-<p>
-  <a href="https://github.com/MikolajKos/LogGrid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/loggrid-dark-3.svg"><img src="assets/loggrid-light-3.svg" alt="LogGrid: distributed log analysis system in C++, Asio, Docker, AWS" width="49%"></picture></a>
-  <a href="https://github.com/MikolajKos/crazy-printer-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crazy-printer-dark-3.svg"><img src="assets/crazy-printer-light-3.svg" alt="Crazy Printer API: C++20 multithreaded fake log generator" width="49%"></picture></a>
-</p>
-<p>
-  <a href="https://mickeywalker.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mickeywalker-dark-3.svg"><img src="assets/mickeywalker-light-3.svg" alt="mickeywalker.me: bilingual blog built with Next.js" width="49%"></picture></a>
-</p>
+<p align="center"><a href="https://github.com/MikolajKos/LogGrid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/loggrid-dark-8.svg"><img src="assets/loggrid-light-8.svg" alt="LogGrid: distributed analysis system for satellite telemetry in C++, Asio, Docker, AWS" width="50%"></picture></a><a href="https://github.com/MikolajKos/crazy-printer-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crazy-printer-dark-6.svg"><img src="assets/crazy-printer-light-6.svg" alt="Crazy Printer API: C++20 multithreaded fake log generator" width="50%"></picture></a><br><a href="https://github.com/MikolajKos/shipping-warehouse-simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/warehouse-dark-6.svg"><img src="assets/warehouse-light-6.svg" alt="Warehouse Simulator: concurrent logistics simulation in C11 with System V IPC" width="50%"></picture></a><a href="https://mickeywalker.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mickeywalker-dark-6.svg"><img src="assets/mickeywalker-light-6.svg" alt="mickeywalker.me: bilingual blog built with Next.js" width="50%"></picture></a></p>
 
 <br>
 
