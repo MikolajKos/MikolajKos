@@ -7,11 +7,11 @@ Hi, I'm **Mikołaj**, writing as **Mickey Walker**. I study computer science at 
 <br>
 
 <p>
-  <a href="https://github.com/MikolajKos/LogGrid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/loggrid-dark-2.svg"><img src="assets/loggrid-light-2.svg" alt="LogGrid: distributed log analysis system in C++, Asio, Docker, AWS" width="49%"></picture></a>
-  <a href="LINK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crazy-printer-dark-2.svg"><img src="assets/crazy-printer-light-2.svg" alt="Crazy Printer API: C++20 multithreaded fake log generator" width="49%"></picture></a>
+  <a href="https://github.com/MikolajKos/LogGrid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/loggrid-dark-3.svg"><img src="assets/loggrid-light-3.svg" alt="LogGrid: distributed log analysis system in C++, Asio, Docker, AWS" width="49%"></picture></a>
+  <a href="LINK"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crazy-printer-dark-3.svg"><img src="assets/crazy-printer-light-3.svg" alt="Crazy Printer API: C++20 multithreaded fake log generator" width="49%"></picture></a>
 </p>
 <p>
-  <a href="https://mickeywalker.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mickeywalker-dark-2.svg"><img src="assets/mickeywalker-light-2.svg" alt="mickeywalker.me: bilingual blog built with Next.js" width="49%"></picture></a>
+  <a href="https://mickeywalker.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mickeywalker-dark-3.svg"><img src="assets/mickeywalker-light-3.svg" alt="mickeywalker.me: bilingual blog built with Next.js" width="49%"></picture></a>
 </p>
 
 <br>
