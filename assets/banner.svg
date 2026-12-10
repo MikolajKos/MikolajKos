@@ -2,12 +2,15 @@
 <style>
 .tw{animation:tw 4s ease-in-out infinite}.tw1{animation-delay:1.3s}.tw2{animation-delay:2.6s}
 @keyframes tw{0%,100%{opacity:.9}50%{opacity:.15}}
-@media (prefers-reduced-motion: reduce){.tw{animation:none}}
+.m{opacity:0;animation:fall 13s linear infinite}.m2{animation-duration:19s;animation-delay:7s}
+@keyframes fall{0%{opacity:0;transform:translate(0,0)}1%{opacity:1}6%{opacity:0;transform:translate(-420px,210px)}100%{opacity:0;transform:translate(-420px,210px)}}
+@media (prefers-reduced-motion: reduce){.tw,.m{animation:none}.m{opacity:0}}
 </style>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000000"/><stop offset="1" stop-color="#000000"/></linearGradient>
 <radialGradient id="planet" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#2d5a99"/><stop offset="0.6" stop-color="#0e1d33"/><stop offset="1" stop-color="#000000"/></radialGradient>
 <clipPath id="r"><rect width="1200" height="400" rx="18"/></clipPath>
+<linearGradient id="tail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 </defs>
 <g clip-path="url(#r)">
 <rect width="1200" height="400" fill="url(#bg)"/>
@@ -153,6 +156,8 @@
 <circle cx="144.0" cy="370.6" r="0.6" fill="#fff" opacity="0.84"/>
 <circle cx="930" cy="96" r="3.2" fill="#9fd3ff"/>
 <circle cx="930" cy="96" r="9" fill="#9fd3ff" opacity="0.18"/>
+<g class="m"><g transform="translate(1050 40) rotate(-26.6)"><rect width="140" height="2" rx="1" fill="url(#tail)"/><circle r="1.8" fill="#fff"/></g></g>
+<g class="m m2"><g transform="translate(760 20) rotate(-26.6)"><rect width="110" height="1.6" rx="0.8" fill="url(#tail)"/><circle r="1.5" fill="#fff"/></g></g>
 <g transform="translate(220 200) scale(0.32)">
   <g id="eye">
     <path d="M -280.0 0 A 406.00 406.00 0 0 1 280.0 0 A 406.00 406.00 0 0 1 -280.0 0 Z M -227.92 0 A 372.00 372.00 0 0 1 227.92 0 A 372.00 372.00 0 0 1 -227.92 0 Z" fill="#f4efe6" fill-rule="evenodd"/>
