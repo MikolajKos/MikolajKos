@@ -11,6 +11,7 @@ Hi, I'm **Mikołaj**, writing as **Mickey Walker**. I study computer science at 
   <a href="https://github.com/MikolajKos/crazy-printer-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/crazy-printer-dark-3.svg"><img src="assets/crazy-printer-light-3.svg" alt="Crazy Printer API: C++20 multithreaded fake log generator" width="49%"></picture></a>
 </p>
 <p>
+  <a href="https://github.com/MikolajKos/shipping-warehouse-simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/warehouse-dark-3.svg"><img src="assets/warehouse-light-3.svg" alt="Warehouse Simulator: concurrent logistics simulation in C11 with System V IPC" width="49%"></picture></a>
   <a href="https://mickeywalker.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mickeywalker-dark-3.svg"><img src="assets/mickeywalker-light-3.svg" alt="mickeywalker.me: bilingual blog built with Next.js" width="49%"></picture></a>
 </p>
 
